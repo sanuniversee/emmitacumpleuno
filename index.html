@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>-</title>
+  <style>
+    html {
+      line-height: 1.5;
+      font-family: Georgia, serif;
+      font-size: 20px;
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 1em;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, 'Lucida Console', Consolas, monospace;
+      font-size: 85%;
+      margin: 0;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    span.underline{text-decoration: underline;}
+    div.column{display: inline-block; vertical-align: top; width: 50%;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+&lt;!DOCTYPE html&gt;
+<html lang="es">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body { margin: 0; font-family: "Century Gothic", sans-serif; background: linear-gradient(#fafaff, #fcecff); color: #4b3b63; overflow-x: hidden; position: relative; }
+    h1, h2 { font-weight: 600; text-shadow: 0 0 6px rgba(255,255,255,0.6); }
+    .hero { text-align: center; padding: 15px; animation: fadeIn 1.5s ease-in-out; }
+    .hero-img-wrapper { position: relative; display: inline-block; }
+    .hero img { width: 95%; max-width: 460px; border-radius: 30px; animation: float 4s ease-in-out infinite; border: 15px solid transparent; border-image: url('https://i.imgur.com/Qx1Shnq.png') 30 round; }
+    .glitter { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; background: url('https://i.imgur.com/J3E0VSu.png'); background-size: cover; opacity: 0.35; mix-blend-mode: screen; animation: glitterMove 6s linear infinite; border-radius: 30px; }
+    @keyframes glitterMove { 0% { background-position: 0 0; } 100% { background-position: 200px 200px; } }
+    @keyframes float { 0% { transform: translateY(0); } 50% { transform: translateY(-8px); } 100% { transform: translateY(0); } }
+    .box { background: #ffffffd9; margin: 20px auto; padding: 20px; width: 90%; max-width: 550px; border-radius: 25px; text-align: center; backdrop-filter: blur(6px); animation: fadeUp 1.3s ease; box-shadow: 0 8px 25px rgba(120,90,180,0.15); border: 6px solid transparent; border-image: url('https://i.imgur.com/zbSQqgQ.png') 30 round; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    .btn { display: inline-block; background: linear-gradient(135deg, #d7b2ff, #a6d8ff); padding: 12px 22px; color: #fff; text-decoration: none; border-radius: 40px; font-weight: bold; transition: .3s; }
+    .btn:hover { transform: scale(1.06); box-shadow: 0 0 15px rgba(160,120,255,.6); }
+    .countdown { font-size: 1.5rem; font-weight: bold; color: #6d4fb0; margin-top: 10px; }
+    .butterflies { position: fixed; width: 100%; height: 100%; pointer-events: none; top: 0; left: 0; z-index: 10; }
+    .butterfly { position: absolute; width: 35px; opacity: 0.8; animation: fly 9s linear infinite; }
+    @keyframes fly { 0% { transform: translateY(0) translateX(0) rotate(0deg); } 50% { transform: translateY(-200px) translateX(40px) rotate(20deg); } 100% { transform: translateY(-400px) translateX(-20px) rotate(-10deg); } }
+    audio { display: none; }
+    .map { width: 100%; height: 250px; border-radius: 20px; border: none; margin-top: 10px; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+</style>
+</head>
+<body>
+<audio autoplay loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7fdfd5b9b7.mp3?filename=fantasy-ambient-110624.mp3" type="audio/mpeg">
+</audio>
+<div class="butterflies">
+<pre><code>&lt;img src=&quot;https://i.imgur.com/K8tUx7g.png&quot; class=&quot;butterfly&quot; style=&quot;left:10%; animation-delay:1s;&quot;&gt;
+&lt;img src=&quot;https://i.imgur.com/K8tUx7g.png&quot; class=&quot;butterfly&quot; style=&quot;left:50%; animation-delay:3s;&quot;&gt;
+&lt;img src=&quot;https://i.imgur.com/K8tUx7g.png&quot; class=&quot;butterfly&quot; style=&quot;left:80%; animation-delay:5s;&quot;&gt;</code></pre>
+</div>
+<div class="hero">
+<pre><code>&lt;div class=&quot;hero-img-wrapper&quot;&gt;
+    &lt;img src=&quot;https://files.oaiusercontent.com/file-cb3f40b4-30d7-40bc-adfe-493a78c6700b&quot; alt=&quot;Emma Isabella&quot;&gt;
+    &lt;div class=&quot;glitter&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;h1&gt;✨ Primer Añito ✨&lt;/h1&gt;
+&lt;h2&gt;Emma Isabella&lt;/h2&gt;</code></pre>
+</div>
+<div class="box">
+<pre><code>&lt;h2&gt;🧚‍♀️ Cuento mágico&lt;/h2&gt;
+&lt;p&gt;En lo profundo del Bosque Encantado, donde las haditas coronan las flores y las mariposas brillan como luz de luna… nació una pequeña estrella llamada &lt;b&gt;Emma Isabella&lt;/b&gt;.&lt;/p&gt;
+&lt;p&gt;Hoy, tras un año lleno de magia, risas y dulzura, las criaturas del bosque abren sus alas para celebrar su primer añito. Y tú estás invitado a ser parte de esta historia encantada.&lt;/p&gt;</code></pre>
+</div>
+<div class="box">
+<pre><code>&lt;h2&gt;🎀 Falta muy poquito…&lt;/h2&gt;
+&lt;div class=&quot;countdown&quot; id=&quot;countdown&quot;&gt;Cargando...&lt;/div&gt;</code></pre>
+</div>
+<script>
+    const objetivo = new Date("Dec 13, 2025 17:00:00").getTime();
+    setInterval(function(){
+        const ahora = new Date().getTime();
+        const diff = objetivo - ahora;
+
+        const d = Math.floor(diff/(1000*60*60*24));
+        const h = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+        const m = Math.floor((diff%(1000*60*60))/(1000*60));
+        const s = Math.floor((diff%(1000*60))/1000);
+
+        document.getElementById("countdown").innerHTML =
+        d+"d : "+h+"h : "+m+"m : "+s+"s";
+    },1000);
+</script>
+<div class="box">
+<pre><code>&lt;h2&gt;📅 Detalles del evento&lt;/h2&gt;
+&lt;p&gt;&lt;b&gt;📆 13 de diciembre de 2025&lt;/b&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;⏰ 17:00 hs&lt;/b&gt;&lt;/p&gt;</code></pre>
+</div>
+<div class="box">
+<pre><code>&lt;h2&gt;📍 Lugar&lt;/h2&gt;
+&lt;p&gt;Quinta MC – Km 10 Akaray&lt;/p&gt;
+&lt;iframe class=&quot;map&quot; src=&quot;https://www.google.com/maps/embed/v1/place?key=AIzaSyD-PLACEHOLDER&amp;q=Km+10+Akaray,Paraguay&quot; allowfullscreen&gt;&lt;/iframe&gt;</code></pre>
+</div>
+<div class="box">
+<pre><code>&lt;h2&gt;✨ Confirmación de asistencia&lt;/h2&gt;
+&lt;p&gt;Por favor confirma tu asistencia enviando un mensaje:&lt;/p&gt;
+&lt;a class=&quot;btn&quot; href=&quot;https://wa.me/595973634000?text=Hola%20quiero%20confirmar%20mi%20asistencia%20al%20cumple%20de%20Emma%20Isabella%20💖&quot; target=&quot;_blank&quot;&gt;Confirmar asistencia&lt;/a&gt;</code></pre>
+</div>
+<div class="box">
+<pre><code>&lt;h2&gt;📸 Galería mágica&lt;/h2&gt;
+&lt;p&gt;Subirás las fotos manualmente aquí en Google Sites 💗&lt;/p&gt;</code></pre>
+</div>
+</body>
+</html>
+</body>
+</html>
